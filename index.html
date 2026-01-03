@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NK-Service | Boutique de Mode Homme à Abidjan</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="NK-Service - Votre boutique de mode masculine premium à Abidjan et Akoboissué. Découvrez notre collection de chaussures, chemises, pantalons et tee-shirts de qualité.">
+    <meta name="keywords"
+        content="mode homme, vêtements homme, chaussures homme, chemises, pantalons, tee-shirts, Abidjan, Akoboissué, Côte d'Ivoire">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="NK-Service | Mode Masculine Premium">
+    <meta property="og:description"
+        content="Votre boutique de mode masculine à Abidjan et Akoboissué. Chaussures, chemises, pantalons et tee-shirts de qualité.">
+    <meta property="og:image" content="assets/images/og-image.png">
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NK-Service | Mode Masculine Premium">
+    <meta name="twitter:description" content="Votre boutique de mode masculine à Abidjan et Akoboissué.">
+    <meta name="twitter:image" content="assets/images/og-image.png">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-glass sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="assets/images/logo.png" alt="NK-Service Logo" style="height: 35px; width: auto;">
+                <span>NK-SERVICE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown">Boutique</a>
+                        <ul class="dropdown-menu border-0 shadow-sm">
+                            <li><a class="dropdown-item" href="chaussures.html">Chaussures</a></li>
+                            <li><a class="dropdown-item" href="tee-shirts.html">Tee-shirts</a></li>
+                            <li><a class="dropdown-item" href="chemises.html">Chemises</a></li>
+                            <li><a class="dropdown-item" href="pantalons.html">Pantalons</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">À Propos</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="theme-toggle" id="themeToggle">
+                            <i class="bi bi-moon-fill"></i>
+                        </button>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a href="panier.html" class="nav-link cart-counter">
+                            <i class="bi bi-bag-heart-fill fs-4"></i>
+                            <span class="cart-badge">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5 mb-5"
+        style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&fit=crop&q=80&w=1920') center/cover; min-height: 80vh; display: flex; align-items: center; color: white;">
+        <div class="container text-center">
+            <h6 class="text-orange fw-bold mb-3">BIENVENUE CHEZ NK-SERVICE</h6>
+            <h1 class="display-3 fw-bold mb-4">L'Élégance de l'Homme <br> Moderne à Abidjan et Akoboissué</h1>
+            <p class="lead mb-5 opacity-75">Découvrez notre collection exclusive de vêtements et chaussures haut de
+                gamme.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#categories" class="btn btn-primary-orange">Voir la Collection</a>
+                <a href="about.html" class="btn btn-outline-light px-4 py-2 border-2 fw-bold"
+                    style="border-radius: 12px;">En savoir plus</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-5 bg-card">
+        <div class="container">
+            <div class="text-center mb-5">
+                <a href="#categories" class="btn btn-outline-orange btn-sm rounded-pill px-4 mb-3"
+                    style="font-size: 0.9rem;">
+                    Cliquez ici pour d'autres catégories <i class="bi bi-arrow-down-short ms-1"></i>
+                </a>
+                <h2 class="fw-bold">Articles Vedettes</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Shoe -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="assets/images/chaussure marron  noir.jpg" class="product-img"
+                                alt="Chaussure Marron Noir">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Sneakers</span>
+                            <h5 class="product-title">Chaussure Marron Noir</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">15 000 FCFA</span>
+                                <button
+                                    onclick="addToCart(1, 'Chaussure Marron Noir', 15000, 'assets/images/chaussure marron  noir.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2">
+                                    <i class="bi bi-cart-plus fs-5"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- T-Shirt -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="assets/images/min.avif" class="product-img" alt="Tee-shirt Minimaliste">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Premium</span>
+                            <h5 class="product-title">Tee-shirt Blanc</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">3 500 FCFA</span>
+                                <button
+                                    onclick="addToCart(5, 'Tee-shirt Minimaliste Blanc', 3500, 'assets/images/min.avif')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2">
+                                    <i class="bi bi-cart-plus fs-5"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Shirt -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="assets/images/chemise blanche.jpg" class="product-img" alt="Chemise Blanche">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Business</span>
+                            <h5 class="product-title">Chemise Blanche</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">5 000 FCFA</span>
+                                <button
+                                    onclick="addToCart(8, 'Chemise Blanche', 5000, 'assets/images/chemise blanche.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2">
+                                    <i class="bi bi-cart-plus fs-5"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pants -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="assets/images/nouveau.jpg" class="product-img" alt="Pantalon Chino">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Casual</span>
+                            <h5 class="product-title">Chino Beige</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">6 000 FCFA</span>
+                                <button
+                                    onclick="addToCart(10, 'Chino Beige Premium', 6000, 'assets/images/nouveau.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2">
+                                    <i class="bi bi-cart-plus fs-5"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Nos Catégories</h2>
+                <div class="mx-auto" style="width: 50px; height: 3px; background: var(--primary-orange);"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <a href="chaussures.html" class="text-decoration-none">
+                        <div class="product-card text-center p-4">
+                            <img src="assets/images/mocassin.jpg" alt="Chaussures" class="category-thumb">
+                            <h5 class="fw-bold mb-0">Chaussures</h5>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="tee-shirts.html" class="text-decoration-none">
+                        <div class="product-card text-center p-4">
+                            <img src="assets/images/tee-shirt.webp" alt="Tee-shirts" class="category-thumb">
+                            <h5 class="fw-bold mb-0">Tee-shirts</h5>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="chemises.html" class="text-decoration-none">
+                        <div class="product-card text-center p-4">
+                            <img src="assets/images/chemise rouge.jpg" alt="Chemises" class="category-thumb">
+                            <h5 class="fw-bold mb-0">Chemises</h5>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-6 col-md-3">
+                    <a href="pantalons.html" class="text-decoration-none">
+                        <div class="product-card text-center p-4">
+                            <img src="assets/images/nouveau.jpg" alt="Pantalons" class="category-thumb">
+                            <h5 class="fw-bold mb-0">Pantalons</h5>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Support Floating -->
+    <a href="https://wa.me/2250702846121" class="btn-whatsapp shadow-lg"
+        style="position: fixed; bottom: 30px; left: 30px; z-index: 1000; background: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; text-decoration: none;">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h4 class="fw-bold text-orange mb-4">NK-SERVICE</h4>
+                    <p class="text-secondary">Votre destination mode incontournable à Abidjan et Akoboissué. Nous
+                        allions élégance,
+                        qualité et modernité pour l'homme d'aujourd'hui. Retrouvez-nous à Koumassi pour une expérience
+                        shopping unique.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="https://www.facebook.com/kayim.truix.7" target="_blank" class="text-orange fs-5"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/kayimtruixofficiel?igsh=MXNxbTJwemNrNDVxbw==" target="_blank"
+                            class="text-orange fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@kayim01?_t=ZN-90qtJM8KQUA&_r=1" target="_blank"
+                            class="text-orange fs-5"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-2 offset-md-1">
+                    <h5 class="fw-bold mb-4">Navigation</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-secondary">Accueil</a></li>
+                        <li class="mb-2"><a href="chaussures.html" class="text-secondary">Chaussures</a></li>
+                        <li class="mb-2"><a href="tee-shirts.html" class="text-secondary">Tee-shirts</a></li>
+                        <li class="mb-2"><a href="chemises.html" class="text-secondary">Chemises</a></li>
+                        <li class="mb-2"><a href="pantalons.html" class="text-secondary">Pantalons</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h5 class="fw-bold mb-4">Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="about.html" class="text-secondary">À Propos</a></li>
+                        <li class="mb-2"><a href="panier.html" class="text-secondary">Mon Panier</a></li>
+                        <li class="mb-2"><a href="#" class="text-secondary">Livraison</a></li>
+                        <li class="mb-2"><a href="#" class="text-secondary">Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-4">Contact</h5>
+                    <p class="text-secondary mb-2"><i class="bi bi-geo-alt-fill text-orange me-2"></i> Akoboissué,
+                        Abidjan
+                    </p>
+                    <p class="text-secondary mb-2"><i class="bi bi-telephone-fill text-orange me-2"></i> +225 01 72 64
+                        91 10</p>
+                    <p class="text-secondary mb-2"><i class="bi bi-envelope-fill text-orange me-2"></i>
+                        truixk@gmail.com</p>
+                    <p class="text-secondary mb-2"><i class="bi bi-clock-fill text-orange me-2"></i> Lun - Sam: 08h -
+                        20h</p>
+                </div>
+            </div>
+            <hr class="my-5 border-secondary opacity-25">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-secondary small mb-0">&copy; 2025 NK-Service. Tous droits réservés.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

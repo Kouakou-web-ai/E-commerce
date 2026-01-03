@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chemises Homme | NK-Service</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Collection de chemises pour homme chez NK-Service. Chemises business et casual de qualité à Abidjan et Akoboissué.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Chemises Homme | NK-Service">
+    <meta property="og:description" content="Collection de chemises pour homme - Business et casual de qualité.">
+    <meta property="og:image" content="assets/images/og-image.png">
+    <meta property="og:type" content="website">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-glass sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="assets/images/logo.png" alt="NK-Service Logo" style="height: 35px; width: auto;">
+                <span>NK-SERVICE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chaussures.html">Chaussures</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tee-shirts.html">Tee-shirts</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="chemises.html">Chemises</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pantalons.html">Pantalons</a></li>
+                    <li class="nav-item ms-lg-3"><button class="theme-toggle" id="themeToggle"><i
+                                class="bi bi-moon-fill"></i></button></li>
+                    <li class="nav-item ms-lg-3"><a href="panier.html" class="nav-link cart-counter"><i
+                                class="bi bi-bag-heart-fill fs-4"></i><span class="cart-badge">0</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="py-5 bg-card">
+        <div class="container text-center">
+            <h1 class="fw-bold mb-0">Nos Chemises</h1>
+            <p class="text-secondary">L'élégance formelle et décontractée.</p>
+        </div>
+    </section>
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Chemise 1 -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container"><img src="assets/images/chemise blanche.jpg"
+                                class="product-img" alt="Chemise Blanche"></div>
+                        <div class="product-info">
+                            <span class="product-category">Business</span>
+                            <h5 class="product-title">Chemise Blanche</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">5 000 FCFA</span>
+                                <button
+                                    onclick="addToCart(8, 'Chemise Blanche', 5000, 'assets/images/chemise blanche.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2"><i
+                                        class="bi bi-cart-plus fs-5"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chemise 2 -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container"><img src="assets/images/chemise bleu-ciel.jpg"
+                                class="product-img" alt="Chemise Bleu Ciel"></div>
+                        <div class="product-info">
+                            <span class="product-category">Classique</span>
+                            <h5 class="product-title">Chemise Bleu Ciel</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">6 000 FCFA</span>
+                                <button
+                                    onclick="addToCart(9, 'Chemise Bleu Ciel', 6000, 'assets/images/chemise bleu-ciel.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2"><i
+                                        class="bi bi-cart-plus fs-5"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chemise 3 -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container"><img src="assets/images/chemise bleu.jpg" class="product-img"
+                                alt="Chemise Bleu"></div>
+                        <div class="product-info">
+                            <span class="product-category">Decontracté</span>
+                            <h5 class="product-title">Chemise Bleu</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">6 000 FCFA</span>
+                                <button onclick="addToCart(20, 'Chemise Bleu', 6000, 'assets/images/chemise bleu.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2"><i
+                                        class="bi bi-cart-plus fs-5"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chemise 4 -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container"><img src="assets/images/chemise marron.jpg"
+                                class="product-img" alt="Chemise Marron"></div>
+                        <div class="product-info">
+                            <span class="product-category">Vintage</span>
+                            <h5 class="product-title">Chemise Marron</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">6 000 FCFA</span>
+                                <button
+                                    onclick="addToCart(21, 'Chemise Marron', 6000, 'assets/images/chemise marron.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2"><i
+                                        class="bi bi-cart-plus fs-5"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chemise 5 -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container"><img src="assets/images/chemise noir.jpg" class="product-img"
+                                alt="Chemise Noir"></div>
+                        <div class="product-info">
+                            <span class="product-category">Soirée</span>
+                            <h5 class="product-title">Chemise Noir</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">6 000 FCFA</span>
+                                <button onclick="addToCart(22, 'Chemise Noir', 6000, 'assets/images/chemise noir.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2"><i
+                                        class="bi bi-cart-plus fs-5"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chemise 6 -->
+                <div class="col-6 col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-img-container"><img src="assets/images/chemise rouge.jpg"
+                                class="product-img" alt="Chemise Rouge"></div>
+                        <div class="product-info">
+                            <span class="product-category">Tendance</span>
+                            <h5 class="product-title">Chemise Rouge</h5>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">6 000 FCFA</span>
+                                <button
+                                    onclick="addToCart(23, 'Chemise Rouge', 6000, 'assets/images/chemise rouge.jpg')"
+                                    class="btn btn-primary-orange btn-sm rounded-circle p-2"><i
+                                        class="bi bi-cart-plus fs-5"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4 text-start">
+                <div class="col-md-4 text-center text-md-start">
+                    <h4 class="fw-bold text-orange mb-4">NK-SERVICE</h4>
+                    <p class="text-secondary small">Élégance masculine à Abidjan.</p>
+                    <div class="d-flex gap-3 mt-4 justify-content-center justify-content-md-start">
+                        <a href="https://www.facebook.com/kayim.truix.7" target="_blank" class="text-orange fs-5"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/kayimtruixofficiel?igsh=MXNxbTJwemNrNDVxbw==" target="_blank"
+                            class="text-orange fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@kayim01?_t=ZN-90qtJM8KQUA&_r=1" target="_blank"
+                            class="text-orange fs-5"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center text-md-center">
+                    <h5 class="fw-bold mb-4">Boutique</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="chaussures.html" class="text-secondary">Chaussures</a></li>
+                        <li><a href="tee-shirts.html" class="text-secondary">Tee-shirts</a></li>
+                        <li><a href="chemises.html" class="text-secondary">Chemises</a></li>
+                        <li><a href="pantalons.html" class="text-secondary">Pantalons</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <h5 class="fw-bold mb-4">Contact</h5>
+                    <p class="text-secondary small mb-1">Abidjan: +225 07 58 11 37 86</p>
+                    <p class="text-secondary small mb-1">Akoboissué: +225 07 02 84 61 21</p>
+                    <p class="text-secondary small mb-1">truixk@gmail.com</p>
+                    <p class="text-secondary small">Akoboisuué, Abidjan</p>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary opacity-25">
+            <p class="text-center text-secondary small mb-0">&copy; 2025 NK-Service. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
